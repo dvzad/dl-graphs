@@ -3446,5 +3446,13 @@
     "rating": 4.6,
     "rating_count": 5,
     "review_count": 0
+  },
+  {
+    "date": "2026-12-01",
+    "price": 1375,
+    "sales_point": null,
+    "rating": 4.33,
+    "rating_count": 6,
+    "review_count": 0
   }
 ]
