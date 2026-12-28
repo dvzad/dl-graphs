@@ -2846,5 +2846,13 @@
     "rating": 4.42,
     "rating_count": 333,
     "review_count": 2
+  },
+  {
+    "date": "2026-12-29",
+    "price": 880,
+    "sales_point": 1866,
+    "rating": 4.43,
+    "rating_count": 338,
+    "review_count": 2
   }
 ]
