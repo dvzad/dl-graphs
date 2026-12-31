@@ -3806,5 +3806,13 @@
     "rating": 3.3,
     "rating_count": 10,
     "review_count": 0
+  },
+  {
+    "date": "2026-12-31",
+    "price": 528,
+    "sales_point": 89,
+    "rating": 3.3,
+    "rating_count": 10,
+    "review_count": 0
   }
 ]
