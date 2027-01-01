@@ -3694,5 +3694,13 @@
     "rating": 3.58,
     "rating_count": 40,
     "review_count": 1
+  },
+  {
+    "date": "2027-01-01",
+    "price": 2227,
+    "sales_point": 196,
+    "rating": 3.58,
+    "rating_count": 40,
+    "review_count": 1
   }
 ]

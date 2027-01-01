@@ -3774,5 +3774,13 @@
     "rating": 4.7,
     "rating_count": 20,
     "review_count": 0
+  },
+  {
+    "date": "2027-01-01",
+    "price": 880,
+    "sales_point": 140,
+    "rating": 4.7,
+    "rating_count": 20,
+    "review_count": 0
   }
 ]
