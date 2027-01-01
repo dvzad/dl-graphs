@@ -3694,5 +3694,13 @@
     "rating": null,
     "rating_count": null,
     "review_count": 0
+  },
+  {
+    "date": "2027-01-02",
+    "price": 1815,
+    "sales_point": 72,
+    "rating": null,
+    "rating_count": null,
+    "review_count": 0
   }
 ]
